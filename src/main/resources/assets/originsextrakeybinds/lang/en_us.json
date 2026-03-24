@@ -1,0 +1,11 @@
+{
+  "key.originsextrakeybinds.tertiary_active": "3rd Ability Key (Tertiary)",
+  "key.originsextrakeybinds.quaternary_active": "4th Ability Key (Quaternary)",
+  "key.originsextrakeybinds.quinary_active": "5th Ability Key (Quinary)",
+  "key.originsextrakeybinds.senary_active": "6th Ability Key (Senary)",
+  "key.originsextrakeybinds.septenary_active": "7th Ability Key (Septenary)",
+  "key.originsextrakeybinds.octonary_active": "8th Ability Key (Octonary)",
+  "key.originsextrakeybinds.nonary_active": "9th Ability Key (Nonary)",
+  "key.originsextrakeybinds.denary_active": "10th Ability Key (Denary)",
+  "category.originsextrakeybinds": "Origins Extra Keybinds"
+}
