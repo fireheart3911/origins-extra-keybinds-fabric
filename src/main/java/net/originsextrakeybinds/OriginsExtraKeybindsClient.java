@@ -1,78 +1,81 @@
 package net.originsextrakeybinds;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.minecraft.client.option.KeyBinding;
-import net.minecraft.client.util.InputUtil;
+import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import net.minecraft.client.KeyMapping;
+import net.minecraft.resources.Identifier;
 import org.lwjgl.glfw.GLFW;
 
 public class OriginsExtraKeybindsClient implements ClientModInitializer {
     public static final String MOD_ID = "originsextrakeybinds";
-    public static final String CATEGORY = "category.originsextrakeybinds";
+    public static final KeyMapping.Category CATEGORY = KeyMapping.Category.register(
+            Identifier.fromNamespaceAndPath(MOD_ID, "category")
+    );
 
-    public static KeyBinding TERTIARY_ACTIVE;
-    public static KeyBinding QUATERNARY_ACTIVE;
-    public static KeyBinding QUINARY_ACTIVE;
-    public static KeyBinding SENARY_ACTIVE;
-    public static KeyBinding SEPTENARY_ACTIVE;
-    public static KeyBinding OCTONARY_ACTIVE;
-    public static KeyBinding NONARY_ACTIVE;
-    public static KeyBinding DENARY_ACTIVE;
+    public static KeyMapping TERTIARY_ACTIVE;
+    public static KeyMapping QUATERNARY_ACTIVE;
+    public static KeyMapping QUINARY_ACTIVE;
+    public static KeyMapping SENARY_ACTIVE;
+    public static KeyMapping SEPTENARY_ACTIVE;
+    public static KeyMapping OCTONARY_ACTIVE;
+    public static KeyMapping NONARY_ACTIVE;
+    public static KeyMapping DENARY_ACTIVE;
 
     @Override
     public void onInitializeClient() {
-        TERTIARY_ACTIVE = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+        TERTIARY_ACTIVE = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.originsextrakeybinds.tertiary_active",
-                InputUtil.Type.KEYSYM,
+                InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN,
                 CATEGORY
         ));
 
-        QUATERNARY_ACTIVE = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+        QUATERNARY_ACTIVE = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.originsextrakeybinds.quaternary_active",
-                InputUtil.Type.KEYSYM,
+                InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN,
                 CATEGORY
         ));
 
-        QUINARY_ACTIVE = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+        QUINARY_ACTIVE = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.originsextrakeybinds.quinary_active",
-                InputUtil.Type.KEYSYM,
+                InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN,
                 CATEGORY
         ));
 
-        SENARY_ACTIVE = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+        SENARY_ACTIVE = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.originsextrakeybinds.senary_active",
-                InputUtil.Type.KEYSYM,
+                InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN,
                 CATEGORY
         ));
 
-        SEPTENARY_ACTIVE = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+        SEPTENARY_ACTIVE = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.originsextrakeybinds.septenary_active",
-                InputUtil.Type.KEYSYM,
+                InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN,
                 CATEGORY
         ));
 
-        OCTONARY_ACTIVE = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+        OCTONARY_ACTIVE = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.originsextrakeybinds.octonary_active",
-                InputUtil.Type.KEYSYM,
+                InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN,
                 CATEGORY
         ));
 
-        NONARY_ACTIVE = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+        NONARY_ACTIVE = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.originsextrakeybinds.nonary_active",
-                InputUtil.Type.KEYSYM,
+                InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN,
                 CATEGORY
         ));
 
-        DENARY_ACTIVE = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+        DENARY_ACTIVE = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.originsextrakeybinds.denary_active",
-                InputUtil.Type.KEYSYM,
+                InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_UNKNOWN,
                 CATEGORY
         ));
